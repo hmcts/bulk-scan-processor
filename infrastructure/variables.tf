@@ -31,6 +31,12 @@ variable "jenkins_AAD_objectId" {
   description = "(Required) The Azure AD object ID of a user, service principal or security group in the Azure Active Directory tenant for the vault. The object ID must be unique for the list of access policies."
 }
 
+variable "service_criticality" {
+  description = "Production service criticality rating from 1 to 5."
+  type        = number
+  default     = 1
+}
+
 variable "capacity" {
   default = "1"
 }

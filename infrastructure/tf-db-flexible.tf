@@ -25,6 +25,7 @@ module "postgresql" {
   business_area = "cft"
   pgsql_version = "15"
   subnet_suffix = "expanded"
+  service_criticality = var.env == "prod" ? var.service_criticality : 1
 
   admin_user_object_id = var.jenkins_AAD_objectId
 
