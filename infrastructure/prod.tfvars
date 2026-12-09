@@ -1,5 +1,6 @@
-vault_section = "prod"
-capacity      = "2"
+vault_section       = "prod"
+capacity            = "2"
+service_criticality = 4
 
 scan_delay   = "300000"
 scan_enabled = "true"
