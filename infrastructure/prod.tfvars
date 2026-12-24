@@ -1,6 +1,7 @@
 vault_section       = "prod"
 capacity            = "2"
 service_criticality = 5
+pg_sku              = "GP_Standard_D2s_v3"
 
 scan_delay   = "300000"
 scan_enabled = "true"
