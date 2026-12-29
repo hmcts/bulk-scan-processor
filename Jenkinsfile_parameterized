@@ -1,6 +1,6 @@
 #!groovy
 
-@Library(value="Infrastructure@2.13.4", changelog=false)
+@Library(value="Infrastructure@2.19.1", changelog=false)
 
 def channel = '#bsp-build-notices'
 
